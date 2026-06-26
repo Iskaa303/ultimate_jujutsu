@@ -1,0 +1,30 @@
+# Devenv
+.devenv*
+devenv.local.nix
+devenv.local.yaml
+
+# direnv
+.direnv
+
+# Minecraft / Pakku Ignores
+mods/
+*.zip
+*.jar
+.gradle/
+build/
+
+# Editor / OS ignores
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+.DS_Store
+Thumbs.db
+
+# Config
+config/fml.toml
+config/forge-client.toml
+config/embeddium-fingerprint.json

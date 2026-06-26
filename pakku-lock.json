@@ -1,0 +1,1818 @@
+{
+    "target": "curseforge",
+    "mc_versions": [
+        "1.20.1"
+    ],
+    "loaders": {
+        "forge": "47.4.10"
+    },
+    "projects": [
+        {
+            "pakku_id": "DmyVOrk8FNaDjUqh",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "all-the-commands-api"
+            },
+            "name": {
+                "curseforge": "All The Commands (API)"
+            },
+            "id": {
+                "curseforge": "1528175"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "usefull_commands-1.2.0-forge-1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8154/838/usefull_commands-1.2.0-forge-1.20.1.jar",
+                    "id": "8154838",
+                    "parent_id": "1528175",
+                    "hashes": {
+                        "sha1": "1c4f0e0e4ab607d930407d8fb7d7a27b83883172",
+                        "md5": "c0d4c01aabba41bf07dc31272cec23be"
+                    },
+                    "required_dependencies": [],
+                    "size": 158619,
+                    "date_published": "2026-05-27T15:39:45.450Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "cH7Bgkinv5TPiB5K",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "appleskin"
+            },
+            "name": {
+                "curseforge": "AppleSkin"
+            },
+            "id": {
+                "curseforge": "248787"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "appleskin-forge-mc1.20.1-2.5.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "neoforge",
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/4770/828/appleskin-forge-mc1.20.1-2.5.1.jar",
+                    "id": "4770828",
+                    "parent_id": "248787",
+                    "hashes": {
+                        "sha1": "81919356f84eab14258db98924b66c3c38e372b1",
+                        "md5": "dae63cea9c951dda542a4005ceef3953"
+                    },
+                    "required_dependencies": [],
+                    "size": 47428,
+                    "date_published": "2023-09-27T04:39:49.087Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "Fk0qcS4JPG3QLvcS",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "architectury-api"
+            },
+            "name": {
+                "curseforge": "Architectury API"
+            },
+            "id": {
+                "curseforge": "419699"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "architectury-9.2.14-forge.jar",
+                    "mc_versions": [
+                        "1.20.1",
+                        "1.20"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/5137/938/architectury-9.2.14-forge.jar",
+                    "id": "5137938",
+                    "parent_id": "419699",
+                    "hashes": {
+                        "sha1": "a52918a500ff421180a1cbd1a0cabee712134ec4",
+                        "md5": "76b40d407b6bf0257dd1dab6d3d395d5"
+                    },
+                    "required_dependencies": [],
+                    "size": 580602,
+                    "date_published": "2024-02-26T13:18:59.227Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "Aq8b76bBpu4z8bFM",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "badoptimizations"
+            },
+            "name": {
+                "curseforge": "BadOptimizations"
+            },
+            "id": {
+                "curseforge": "949555"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "BadOptimizations-2.4.1-1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/7338/200/BadOptimizations-2.4.1-1.20.1.jar",
+                    "id": "7338200",
+                    "parent_id": "949555",
+                    "hashes": {
+                        "sha1": "304007dcb0fb15ed1a1bc3771736470dafc5be0f",
+                        "md5": "f8dd994ef309213c5dae5cbeef53123c"
+                    },
+                    "required_dependencies": [],
+                    "size": 460234,
+                    "date_published": "2025-12-15T22:43:01.947Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "lmBLEY0uErdPHsrV",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "balm"
+            },
+            "name": {
+                "curseforge": "Balm"
+            },
+            "id": {
+                "curseforge": "531761"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "balm-forge-1.20.1-7.3.38-all.jar",
+                    "mc_versions": [
+                        "1.20.1",
+                        "1.20"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/7420/617/balm-forge-1.20.1-7.3.38-all.jar",
+                    "id": "7420617",
+                    "parent_id": "531761",
+                    "hashes": {
+                        "sha1": "515905f87268f1eb5af2a9878a84914517efe552",
+                        "md5": "499467bc8050be8893b08995438cc026"
+                    },
+                    "required_dependencies": [],
+                    "size": 591397,
+                    "date_published": "2026-01-05T11:43:31.017Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "3ub01X5JK0v5A99U",
+            "pakku_links": [
+                "E6FVs9A4242Byn8P",
+                "pA4ryBajnZ5rKwm8"
+            ],
+            "type": "MOD",
+            "slug": {
+                "curseforge": "better-combat-by-daedelus"
+            },
+            "name": {
+                "curseforge": "Better Combat [Fabric & Forge]"
+            },
+            "id": {
+                "curseforge": "639842"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "bettercombat-forge-1.9.0+1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1",
+                        "1.20"
+                    ],
+                    "loaders": [
+                        "forge",
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/7287/334/bettercombat-forge-1.9.0+1.20.1.jar",
+                    "id": "7287334",
+                    "parent_id": "639842",
+                    "hashes": {
+                        "sha1": "ea7e7247132cb3acacadd96b2b6b635c4cc63a74",
+                        "md5": "b288dabeb411ef564a660a56e60962c6"
+                    },
+                    "required_dependencies": [
+                        "348521",
+                        "658587"
+                    ],
+                    "size": 1054339,
+                    "date_published": "2025-12-02T21:48:43.227Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "E6FVs9A4242Byn8P",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "cloth-config"
+            },
+            "name": {
+                "curseforge": "Cloth Config API (Fabric/Forge/NeoForge)"
+            },
+            "id": {
+                "curseforge": "348521"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "cloth-config-11.1.136-forge.jar",
+                    "mc_versions": [
+                        "1.20.1",
+                        "1.20"
+                    ],
+                    "loaders": [
+                        "neoforge",
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/5729/105/cloth-config-11.1.136-forge.jar",
+                    "id": "5729105",
+                    "parent_id": "348521",
+                    "hashes": {
+                        "sha1": "c65d07748acc57ceb45d53b3964368b84f34d54f",
+                        "md5": "ca5de5acbcb4a30c010aa6953bd7ef53"
+                    },
+                    "required_dependencies": [],
+                    "size": 1181413,
+                    "date_published": "2024-09-16T17:13:48.940Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "5znLKUhuW3nnamyU",
+            "pakku_links": [
+                "y67YjmSE55aq1f4U"
+            ],
+            "type": "MOD",
+            "slug": {
+                "curseforge": "controlling"
+            },
+            "name": {
+                "curseforge": "Controlling"
+            },
+            "id": {
+                "curseforge": "250398"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "Controlling-forge-1.20.1-12.0.2.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/4646/682/Controlling-forge-1.20.1-12.0.2.jar",
+                    "id": "4646682",
+                    "parent_id": "250398",
+                    "hashes": {
+                        "sha1": "f6d3cdd3ec68c5590cf5b2e89c38dbf031824bfd",
+                        "md5": "952274bc9994bba9733e8747558f73fa"
+                    },
+                    "required_dependencies": [
+                        "858542"
+                    ],
+                    "size": 115280,
+                    "date_published": "2023-07-16T04:39:22.697Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "65vGl3TQPj4uZe8b",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "corail-tombstone"
+            },
+            "name": {
+                "curseforge": "Corail Tombstone"
+            },
+            "id": {
+                "curseforge": "243707"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "tombstone-1.20.1-9.1.0.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8257/477/tombstone-1.20.1-9.1.0.jar",
+                    "id": "8257477",
+                    "parent_id": "243707",
+                    "hashes": {
+                        "sha1": "cbe323b71f2f33c53243171770927c6f063d1994",
+                        "md5": "d06f4058496951dff43cd019e7192c45"
+                    },
+                    "required_dependencies": [],
+                    "size": 2365546,
+                    "date_published": "2026-06-16T11:32:33.373Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "IdNZNwuCJxQwiuS2",
+            "pakku_links": [
+                "AjINet8k1qncSAX6"
+            ],
+            "type": "MOD",
+            "slug": {
+                "curseforge": "cursed-fate-accurate-hakari"
+            },
+            "name": {
+                "curseforge": "Cursed Fate: Accurate Hakari"
+            },
+            "id": {
+                "curseforge": "1507911"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "accurate_hakari-1.0.4-forge-1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8315/847/accurate_hakari-1.0.4-forge-1.20.1.jar",
+                    "id": "8315847",
+                    "parent_id": "1507911",
+                    "hashes": {
+                        "sha1": "b73f56ba51ec9b56ff178b2279fdbd7e3d4b7623",
+                        "md5": "0f7c0e8535ac9ebf1103a2993bf0782f"
+                    },
+                    "required_dependencies": [
+                        "1312547"
+                    ],
+                    "size": 19496877,
+                    "date_published": "2026-06-25T02:48:19.290Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "L4lMPaWPOuicmR2B",
+            "pakku_links": [
+                "AjINet8k1qncSAX6"
+            ],
+            "type": "MOD",
+            "slug": {
+                "curseforge": "cursed-fate-better-traits"
+            },
+            "name": {
+                "curseforge": "Cursed Fate: Better Traits (Cursed Fate Addon)"
+            },
+            "id": {
+                "curseforge": "1526925"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "better_traits-2.1.1-forge-1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8008/792/better_traits-2.1.1-forge-1.20.1.jar",
+                    "id": "8008792",
+                    "parent_id": "1526925",
+                    "hashes": {
+                        "sha1": "69104a9cacfb66f75270669ae98cc23bdc6901bd",
+                        "md5": "c4ccba8bd666ab0832821c10cd50d02c"
+                    },
+                    "required_dependencies": [
+                        "1312547"
+                    ],
+                    "size": 121698,
+                    "date_published": "2026-04-29T08:20:39.820Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "3kbxw7mW5nOvsi78",
+            "pakku_links": [
+                "AjINet8k1qncSAX6"
+            ],
+            "type": "MOD",
+            "slug": {
+                "curseforge": "cursed-tweaks"
+            },
+            "name": {
+                "curseforge": "Cursed Fate: Cursed Tweaks (New Boss Fights!) CursedFate Addon"
+            },
+            "id": {
+                "curseforge": "1426356"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "cursed_tweaks-9.1.0-forge-1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8117/782/cursed_tweaks-9.1.0-forge-1.20.1.jar",
+                    "id": "8117782",
+                    "parent_id": "1426356",
+                    "hashes": {
+                        "sha1": "7300ab34ec85294daf889dbc0f199509c935e8cd",
+                        "md5": "1fc4aebf4bacd3764afffb414196b84b"
+                    },
+                    "required_dependencies": [
+                        "1312547"
+                    ],
+                    "size": 11690357,
+                    "date_published": "2026-05-20T08:47:32.283Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "zC9NxiXl6fHSMhML",
+            "pakku_links": [
+                "AjINet8k1qncSAX6"
+            ],
+            "type": "MOD",
+            "slug": {
+                "curseforge": "kashimo-mythical-beast-amber-cursed-fate-addon"
+            },
+            "name": {
+                "curseforge": "Cursed Fate: Mythical Beast Amber"
+            },
+            "id": {
+                "curseforge": "1444729"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "cursedfate_kashimo-2.5.3-forge-1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8301/817/cursedfate_kashimo-2.5.3-forge-1.20.1.jar",
+                    "id": "8301817",
+                    "parent_id": "1444729",
+                    "hashes": {
+                        "sha1": "4bb1c89ba1d2c270e632b187df68525d913ee20c",
+                        "md5": "12ad6018349d5ce3eeb1cb173bac002a"
+                    },
+                    "required_dependencies": [
+                        "1312547"
+                    ],
+                    "size": 12536379,
+                    "date_published": "2026-06-22T17:41:56.903Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "4v3UthlirYiAxkGq",
+            "pakku_links": [
+                "AjINet8k1qncSAX6"
+            ],
+            "type": "MOD",
+            "slug": {
+                "curseforge": "cf-ratio-technique"
+            },
+            "name": {
+                "curseforge": "Cursed Fate: Ratio Technique Addon"
+            },
+            "id": {
+                "curseforge": "1472531"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "ratio_addon-1.0.0-forge-1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8084/90/ratio_addon-1.0.0-forge-1.20.1.jar",
+                    "id": "8084090",
+                    "parent_id": "1472531",
+                    "hashes": {
+                        "sha1": "4c769c9081b832542d3b142018d57abd319a25f8",
+                        "md5": "0d783c10f2dd40c127919b7c6cecde97"
+                    },
+                    "required_dependencies": [
+                        "1312547"
+                    ],
+                    "size": 1858845,
+                    "date_published": "2026-05-13T19:10:10.633Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "MLPmHa6rAH4SR0fz",
+            "pakku_links": [
+                "AjINet8k1qncSAX6"
+            ],
+            "type": "MOD",
+            "slug": {
+                "curseforge": "cursed-fate-technique-extinguishment"
+            },
+            "name": {
+                "curseforge": "Cursed Fate: Technique Extinguishment"
+            },
+            "id": {
+                "curseforge": "1506690"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "cursedfate_angel-1.1.2-forge-1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8292/697/cursedfate_angel-1.1.2-forge-1.20.1.jar",
+                    "id": "8292697",
+                    "parent_id": "1506690",
+                    "hashes": {
+                        "sha1": "dd6b90f2e978cff444ef9ec4d5b836a76f448d5a",
+                        "md5": "37f9af4a8d66a2c495283e4febb644c0"
+                    },
+                    "required_dependencies": [
+                        "1312547"
+                    ],
+                    "size": 5007422,
+                    "date_published": "2026-06-21T11:27:41.753Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "nGB4gSLfveuF9E6J",
+            "pakku_links": [
+                "DmyVOrk8FNaDjUqh",
+                "AjINet8k1qncSAX6"
+            ],
+            "type": "MOD",
+            "slug": {
+                "curseforge": "cursed-fate-projection-sorcery"
+            },
+            "name": {
+                "curseforge": "Cursed Fate:projection Sorcery"
+            },
+            "id": {
+                "curseforge": "1445207"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "hayro_baba_pro-1.18.0-forge-1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8012/299/hayro_baba_pro-1.18.0-forge-1.20.1.jar",
+                    "id": "8012299",
+                    "parent_id": "1445207",
+                    "hashes": {
+                        "sha1": "0a612f52131e4e239a96ceed9771da9916c9aba4",
+                        "md5": "a80d5ba9a4a63809925a18d12cc7e0e5"
+                    },
+                    "required_dependencies": [
+                        "1528175",
+                        "1312547"
+                    ],
+                    "size": 1078869,
+                    "date_published": "2026-04-29T23:03:18.617Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "WOLEuh0TW97qDjiM",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "cursed-fate-cursed-souls"
+            },
+            "name": {
+                "curseforge": "Cursed Souls (Cursed Fate Addon)"
+            },
+            "id": {
+                "curseforge": "1516577"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "cursed_souls-2.1.8-forge-1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8008/993/cursed_souls-2.1.8-forge-1.20.1.jar",
+                    "id": "8008993",
+                    "parent_id": "1516577",
+                    "hashes": {
+                        "sha1": "579341b427705288535eec745de07e50f37e29a1",
+                        "md5": "78ea4398512f2fe0f77a550ac2c86ede"
+                    },
+                    "required_dependencies": [],
+                    "size": 939856,
+                    "date_published": "2026-04-29T09:13:03.283Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "nqfjqIgOBGL9FPtQ",
+            "pakku_links": [
+                "AjINet8k1qncSAX6"
+            ],
+            "type": "MOD",
+            "slug": {
+                "curseforge": "cursed-speech-cursed-fate-addon"
+            },
+            "name": {
+                "curseforge": "Cursed Speech - Cursed Fate Addon."
+            },
+            "id": {
+                "curseforge": "1465459"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "cursed_fate_and_speech-1.3.0.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/7747/917/cursed_fate_and_speech-1.3.0.jar",
+                    "id": "7747917",
+                    "parent_id": "1465459",
+                    "hashes": {
+                        "sha1": "5a2157cedc13815853f2b76598fd1dee56de1d87",
+                        "md5": "550ea69f643fe068914adc4b21327258"
+                    },
+                    "required_dependencies": [
+                        "1312547"
+                    ],
+                    "size": 339264,
+                    "date_published": "2026-03-12T18:11:38.097Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "rrjv3iu1Rn6qB3vc",
+            "pakku_links": [
+                "AjINet8k1qncSAX6"
+            ],
+            "type": "MOD",
+            "slug": {
+                "curseforge": "cursed-weapons-cursedfateaddon"
+            },
+            "name": {
+                "curseforge": "Cursed Weapons (cursedfateaddon)"
+            },
+            "id": {
+                "curseforge": "1458666"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "cursed_weapons-0.5.0-forge-1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/7602/187/cursed_weapons-0.5.0-forge-1.20.1.jar",
+                    "id": "7602187",
+                    "parent_id": "1458666",
+                    "hashes": {
+                        "sha1": "9d88bf22dd3bceed9b8fbf9d0de72fc3b4c76786",
+                        "md5": "386210f77d35f108437b23ca61ed8f9d"
+                    },
+                    "required_dependencies": [
+                        "1312547"
+                    ],
+                    "size": 213285,
+                    "date_published": "2026-02-10T00:47:54.180Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "Q0hvPDTtNBvsESzU",
+            "pakku_links": [
+                "lmBLEY0uErdPHsrV"
+            ],
+            "type": "MOD",
+            "slug": {
+                "curseforge": "default-options"
+            },
+            "name": {
+                "curseforge": "Default Options"
+            },
+            "id": {
+                "curseforge": "232131"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "defaultoptions-forge-1.20.1-18.0.5.jar",
+                    "mc_versions": [
+                        "1.20.1",
+                        "1.20"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8286/304/defaultoptions-forge-1.20.1-18.0.5.jar",
+                    "id": "8286304",
+                    "parent_id": "232131",
+                    "hashes": {
+                        "sha1": "dddab6a5ff092b4535e9fdfb01e1e011afb90e57",
+                        "md5": "37321393e4891b2cd40bde1f16de4c7b"
+                    },
+                    "required_dependencies": [
+                        "531761"
+                    ],
+                    "size": 101393,
+                    "date_published": "2026-06-20T12:46:40.787Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "j9T0gHoGTtDmdhOM",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "emi"
+            },
+            "name": {
+                "curseforge": "EMI"
+            },
+            "id": {
+                "curseforge": "580555"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "emi-1.1.24+1.20.1+forge.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8081/375/emi-1.1.24+1.20.1+forge.jar",
+                    "id": "8081375",
+                    "parent_id": "580555",
+                    "hashes": {
+                        "sha1": "ea320200878e4a49196760234a22da763671520a",
+                        "md5": "c86d5772fba9fbd4d612f2fe82397f72"
+                    },
+                    "required_dependencies": [],
+                    "size": 1121750,
+                    "date_published": "2026-05-13T06:18:18.303Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "lLeZWcWYt5v8zPfc",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "embeddium"
+            },
+            "name": {
+                "curseforge": "Embeddium"
+            },
+            "id": {
+                "curseforge": "908741"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "embeddium-0.3.31+mc1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "neoforge",
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/5681/725/embeddium-0.3.31+mc1.20.1.jar",
+                    "id": "5681725",
+                    "parent_id": "908741",
+                    "hashes": {
+                        "sha1": "bb2fa8f3e493af16af9160d049f96c614a1faf2f",
+                        "md5": "1dfb2ee49ce9ad5d484ff3eea0d628b7"
+                    },
+                    "required_dependencies": [],
+                    "size": 1320675,
+                    "date_published": "2024-08-31T23:11:49.240Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "V2cYnla63dFnObnH",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "entityculling"
+            },
+            "name": {
+                "curseforge": "Entity Culling Fabric/Forge"
+            },
+            "id": {
+                "curseforge": "448233"
+            },
+            "redistributable": false,
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "entityculling-forge-1.10.5-mc1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8287/086/entityculling-forge-1.10.5-mc1.20.1.jar",
+                    "id": "8287086",
+                    "parent_id": "448233",
+                    "hashes": {
+                        "sha1": "b818f6d792b79f4ec116c89704e70292bd6f72b5",
+                        "md5": "f54a5baa0a9613d13ad0e781d245338b"
+                    },
+                    "required_dependencies": [],
+                    "size": 1590221,
+                    "date_published": "2026-06-20T14:41:40.707Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "LZaPbEBs7E5BAaxa",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "zfastnoise"
+            },
+            "name": {
+                "curseforge": "Fast Noise"
+            },
+            "id": {
+                "curseforge": "1460602"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "zfastnoise-1.0.11+1.20+forge.jar",
+                    "mc_versions": [
+                        "1.20.2",
+                        "1.20.5",
+                        "1.20.1",
+                        "1.20",
+                        "1.20.6",
+                        "1.20.4",
+                        "1.20.3"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://edge.forgecdn.net/files/7976/4/zfastnoise-1.0.11+1.20+forge.jar",
+                    "id": "7976004",
+                    "parent_id": "1460602",
+                    "hashes": {
+                        "sha1": "ae965714803aad1b5b03739f0cb27f88d0a561db",
+                        "md5": "12fb83a22cb4052a498b4cef98e94650"
+                    },
+                    "required_dependencies": [],
+                    "size": 30753,
+                    "date_published": "2026-04-24T05:50:18.557Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "RMixakMjZSSprp2W",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "ferritecore"
+            },
+            "name": {
+                "curseforge": "FerriteCore ((Neo)Forge)"
+            },
+            "id": {
+                "curseforge": "429235"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "ferritecore-6.0.1-forge.jar",
+                    "mc_versions": [
+                        "1.20.1",
+                        "1.20"
+                    ],
+                    "loaders": [
+                        "neoforge",
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/4810/975/ferritecore-6.0.1-forge.jar",
+                    "id": "4810975",
+                    "parent_id": "429235",
+                    "hashes": {
+                        "sha1": "417fb6ce8f52abf40bd9d0390371790f9576f8ba",
+                        "md5": "f52f538207a4829d7060550092ce2383"
+                    },
+                    "required_dependencies": [],
+                    "size": 123034,
+                    "date_published": "2023-10-22T13:35:16.597Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "Gyhn9noKcUJb6x7t",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "geckolib"
+            },
+            "name": {
+                "curseforge": "GeckoLib"
+            },
+            "id": {
+                "curseforge": "388172"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "geckolib-forge-1.20.1-4.8.4.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8285/794/geckolib-forge-1.20.1-4.8.4.jar",
+                    "id": "8285794",
+                    "parent_id": "388172",
+                    "hashes": {
+                        "sha1": "81982cc287f80ffabb2fd36d22cc95e4255c739d",
+                        "md5": "83c73bcbf5778235569025ed968dc3ec"
+                    },
+                    "required_dependencies": [],
+                    "size": 1038209,
+                    "date_published": "2026-06-20T11:07:46.873Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "KkV3osIl47AW7Bzm",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "immediatelyfast"
+            },
+            "name": {
+                "curseforge": "ImmediatelyFast"
+            },
+            "id": {
+                "curseforge": "686911"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "ImmediatelyFast-Forge-1.5.4+1.20.4.jar",
+                    "mc_versions": [
+                        "1.20.2",
+                        "1.20.1",
+                        "1.20",
+                        "1.20.4",
+                        "1.20.3"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/7537/759/ImmediatelyFast-Forge-1.5.4+1.20.4.jar",
+                    "id": "7537759",
+                    "parent_id": "686911",
+                    "hashes": {
+                        "sha1": "e2e60485a0c3efa72f1948c952b095150e3ba4fc",
+                        "md5": "8fb21bb328cc322c6d9749eff087509f"
+                    },
+                    "required_dependencies": [],
+                    "size": 538992,
+                    "date_published": "2026-01-27T21:06:43.760Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "CFlpC8clb6gCbtGX",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "ixeris"
+            },
+            "name": {
+                "curseforge": "Ixeris"
+            },
+            "id": {
+                "curseforge": "1285307"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "Ixeris-4.5.1+1.20.1-forge.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8296/873/Ixeris-4.5.1+1.20.1-forge.jar",
+                    "id": "8296873",
+                    "parent_id": "1285307",
+                    "hashes": {
+                        "sha1": "1aeb5f9bf2ec97b4460d24aa3df25e1391c8607f",
+                        "md5": "d822dd18811711b701e884a0930c3bc9"
+                    },
+                    "required_dependencies": [],
+                    "size": 1477687,
+                    "date_published": "2026-06-21T22:48:17.397Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "Bz82dJO1MjbMVNZ6",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "jade"
+            },
+            "name": {
+                "curseforge": "Jade 🔍"
+            },
+            "id": {
+                "curseforge": "324717"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "Jade-1.20.1-Forge-11.13.2.jar",
+                    "mc_versions": [
+                        "1.20.1",
+                        "1.20"
+                    ],
+                    "loaders": [
+                        "neoforge",
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/6855/440/Jade-1.20.1-Forge-11.13.2.jar",
+                    "id": "6855440",
+                    "parent_id": "324717",
+                    "hashes": {
+                        "sha1": "1997e5fe2db3a0575ca79bfe4720019f01fd2b8c",
+                        "md5": "7c349670f77fd64b9e9854c4a8d82fcc"
+                    },
+                    "required_dependencies": [],
+                    "size": 552486,
+                    "date_published": "2025-08-06T14:19:52.700Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "AjINet8k1qncSAX6",
+            "pakku_links": [
+                "KmrVKsaOMaU3qYCu",
+                "pA4ryBajnZ5rKwm8",
+                "Gyhn9noKcUJb6x7t",
+                "uqJ2Xa4hdz80iGU2"
+            ],
+            "type": "MOD",
+            "slug": {
+                "curseforge": "cursed-fate"
+            },
+            "name": {
+                "curseforge": "Jujutsu Kaisen: Cursed Fate"
+            },
+            "id": {
+                "curseforge": "1312547"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "cursedfate-1.0.39.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/7873/523/cursedfate-1.0.39.jar",
+                    "id": "7873523",
+                    "parent_id": "1312547",
+                    "hashes": {
+                        "sha1": "dab137467b334691c7ffbaeeaeececfb94986ded",
+                        "md5": "43fed4c3a0aec3a0259b3e502e62c69c"
+                    },
+                    "required_dependencies": [
+                        "682065",
+                        "658587",
+                        "388172",
+                        "871522"
+                    ],
+                    "size": 36085010,
+                    "date_published": "2026-04-04T15:43:30.617Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "KmrVKsaOMaU3qYCu",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "kleiders-custom-renderer-api"
+            },
+            "name": {
+                "curseforge": "Kleiders Custom Renderer API"
+            },
+            "id": {
+                "curseforge": "682065"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "kleiders_custom_renderer-7.4.1-forge-1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/6475/112/kleiders_custom_renderer-7.4.1-forge-1.20.1.jar",
+                    "id": "6475112",
+                    "parent_id": "682065",
+                    "hashes": {
+                        "sha1": "9f0f94ed3dd661b542e92d10aa40c8426117b36c",
+                        "md5": "a736904d342c0dfd0803d2d828ffa576"
+                    },
+                    "required_dependencies": [],
+                    "size": 47876,
+                    "date_published": "2025-04-28T23:39:08.943Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "SIcza3rEryZZ5j5g",
+            "pakku_links": [
+                "uoOjY3DNMMKlT1zx",
+                "Fk0qcS4JPG3QLvcS"
+            ],
+            "type": "MOD",
+            "slug": {
+                "curseforge": "kubejs"
+            },
+            "name": {
+                "curseforge": "KubeJS"
+            },
+            "id": {
+                "curseforge": "238086"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "kubejs-forge-2001.6.5-build.26.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8020/595/kubejs-forge-2001.6.5-build.26.jar",
+                    "id": "8020595",
+                    "parent_id": "238086",
+                    "hashes": {
+                        "sha1": "8b0cc9797d4ed00fd2d1002d58960af8b32012ae",
+                        "md5": "64ee6615f19fb9b2b11fee8b7385eaaf"
+                    },
+                    "required_dependencies": [
+                        "416294",
+                        "419699"
+                    ],
+                    "size": 1658792,
+                    "date_published": "2026-05-01T10:43:20.410Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "SM22PxGA6GBiKIIq",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "modernfix"
+            },
+            "name": {
+                "curseforge": "ModernFix"
+            },
+            "id": {
+                "curseforge": "790626"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "modernfix-forge-5.27.51+mc1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8255/312/modernfix-forge-5.27.51+mc1.20.1.jar",
+                    "id": "8255312",
+                    "parent_id": "790626",
+                    "hashes": {
+                        "sha1": "1f69aa3406e24c645d4b9df25c35a6e4deb66527",
+                        "md5": "cbfd7febe91877849117fff48d0b5969"
+                    },
+                    "required_dependencies": [],
+                    "size": 982465,
+                    "date_published": "2026-06-15T23:03:10.743Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "aYOdNI2B5qF7m4ts",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "no-chat-reports"
+            },
+            "name": {
+                "curseforge": "No Chat Reports"
+            },
+            "id": {
+                "curseforge": "634062"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "NoChatReports-FORGE-1.20.1-v2.2.2.jar",
+                    "mc_versions": [
+                        "1.20.1",
+                        "1.20"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/4610/474/NoChatReports-FORGE-1.20.1-v2.2.2.jar",
+                    "id": "4610474",
+                    "parent_id": "634062",
+                    "hashes": {
+                        "sha1": "069396e689ae887d065c8d61b7945e685fbcc65b",
+                        "md5": "3153d1e860c6fefe6dac26efdb5c40c6"
+                    },
+                    "required_dependencies": [],
+                    "size": 272740,
+                    "date_published": "2023-06-26T14:50:49.010Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "61eqquasq25IUidQ",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "parcool"
+            },
+            "name": {
+                "curseforge": "ParCool! ~ Minecraft Parkour ~"
+            },
+            "id": {
+                "curseforge": "482378"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "ParCool-1.20.1-3.4.3.3.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/7760/589/ParCool-1.20.1-3.4.3.3.jar",
+                    "id": "7760589",
+                    "parent_id": "482378",
+                    "hashes": {
+                        "sha1": "55f8b8a9fd9e23cd0dccff56461a8ae88464caed",
+                        "md5": "78a00ab4b122b8fdeb70ace9db397c27"
+                    },
+                    "required_dependencies": [],
+                    "size": 1154052,
+                    "date_published": "2026-03-15T08:26:15.377Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "FDA8yQpPeXkbEQ8y",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "patchouli"
+            },
+            "name": {
+                "curseforge": "Patchouli"
+            },
+            "id": {
+                "curseforge": "306770"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "Patchouli-1.20.1-85-FORGE.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/7731/17/Patchouli-1.20.1-85-FORGE.jar",
+                    "id": "7731017",
+                    "parent_id": "306770",
+                    "hashes": {
+                        "sha1": "d4614507d6e4c7cb464bba5eca891978272062ef",
+                        "md5": "78bd223d069fa9491e940d99a8f426b3"
+                    },
+                    "required_dependencies": [],
+                    "size": 642732,
+                    "date_published": "2026-03-08T21:08:44.413Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "uqJ2Xa4hdz80iGU2",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "photon"
+            },
+            "name": {
+                "curseforge": "Photon"
+            },
+            "id": {
+                "curseforge": "871522"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "photon-forge-1.20.1-1.1.17.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/7501/597/photon-forge-1.20.1-1.1.17.jar",
+                    "id": "7501597",
+                    "parent_id": "871522",
+                    "hashes": {
+                        "sha1": "184dc6f77da9382f0d70e89c4d47364230fb63c7",
+                        "md5": "8fbd45e6f37851cf8d678d44a7806890"
+                    },
+                    "required_dependencies": [],
+                    "size": 5078005,
+                    "date_published": "2026-01-21T16:51:18.763Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "ihhnT1v7nYlSXMHO",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "radium-reforged"
+            },
+            "name": {
+                "curseforge": "Radium Reforged"
+            },
+            "id": {
+                "curseforge": "570017"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "radium-mc1.20.1-0.12.4+git.26c9d8e.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "neoforge",
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/5706/69/radium-mc1.20.1-0.12.4+git.26c9d8e.jar",
+                    "id": "5706069",
+                    "parent_id": "570017",
+                    "hashes": {
+                        "sha1": "f5f5f792473bb7b85ec221f75c5afb3740afb13a",
+                        "md5": "3a46fb58e8ff12213e4dbc909f47a77d"
+                    },
+                    "required_dependencies": [],
+                    "size": 713454,
+                    "date_published": "2024-09-09T08:07:43.540Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "uoOjY3DNMMKlT1zx",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "rhino"
+            },
+            "name": {
+                "curseforge": "Rhino"
+            },
+            "id": {
+                "curseforge": "416294"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "rhino-forge-2001.2.3-build.10.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/6186/971/rhino-forge-2001.2.3-build.10.jar",
+                    "id": "6186971",
+                    "parent_id": "416294",
+                    "hashes": {
+                        "sha1": "c83c9b719a6bab33fbd2b3f2f680eb3adbfc1aa1",
+                        "md5": "59387620b0ef6becbff02c7c1636ad3e"
+                    },
+                    "required_dependencies": [],
+                    "size": 1798244,
+                    "date_published": "2025-02-12T21:26:47.347Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "y67YjmSE55aq1f4U",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "searchables"
+            },
+            "name": {
+                "curseforge": "Searchables"
+            },
+            "id": {
+                "curseforge": "858542"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "Searchables-forge-1.20.1-1.0.3.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/5284/15/Searchables-forge-1.20.1-1.0.3.jar",
+                    "id": "5284015",
+                    "parent_id": "858542",
+                    "hashes": {
+                        "sha1": "ed5a23ec30c90fd06b3f1d8140614028e1fafaee",
+                        "md5": "9f5418e9c08c18a375ef42fada4bcef2"
+                    },
+                    "required_dependencies": [],
+                    "size": 77732,
+                    "date_published": "2024-04-23T06:56:49.313Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "Z9r3zE4wc31Kj6KG",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "servercore"
+            },
+            "name": {
+                "curseforge": "ServerCore"
+            },
+            "id": {
+                "curseforge": "550579"
+            },
+            "redistributable": false,
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "servercore-forge-1.5.2+1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/5929/264/servercore-forge-1.5.2+1.20.1.jar",
+                    "id": "5929264",
+                    "parent_id": "550579",
+                    "hashes": {
+                        "sha1": "75c6418edc76da55ec89f417e8c43c9d1873fceb",
+                        "md5": "7ba2ff373f4f1a44a01513c49a2e8b65"
+                    },
+                    "required_dependencies": [],
+                    "size": 1508496,
+                    "date_published": "2024-11-22T21:48:02.250Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "71xSQEBjM9qffjhY",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "starlight-forge"
+            },
+            "name": {
+                "curseforge": "Starlight (Forge)"
+            },
+            "id": {
+                "curseforge": "526854"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "starlight-1.1.2+forge.1cda73c.jar",
+                    "mc_versions": [
+                        "1.20.1",
+                        "1.20"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/4631/193/starlight-1.1.2+forge.1cda73c.jar",
+                    "id": "4631193",
+                    "parent_id": "526854",
+                    "hashes": {
+                        "sha1": "a915880c7834a0b0f9f300f0e3053deaa9a3205a",
+                        "md5": "da99a054428fb62342b6767b993c4c8d"
+                    },
+                    "required_dependencies": [],
+                    "size": 110583,
+                    "date_published": "2023-07-08T06:07:12.477Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "gXB0wh7Mkd8e4Pca",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "vmp-forge"
+            },
+            "name": {
+                "curseforge": "Very Many Players (Forge)"
+            },
+            "id": {
+                "curseforge": "892037"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "vmp-fabric-mc1.20.1-0.2.0+beta.7.101-all.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "alpha",
+                    "url": "https://edge.forgecdn.net/files/4657/678/vmp-fabric-mc1.20.1-0.2.0+beta.7.101-all.jar",
+                    "id": "4657678",
+                    "parent_id": "892037",
+                    "hashes": {
+                        "sha1": "529e3447d9f9c18dda950a6460a589bdeafc08a4",
+                        "md5": "6ff6de5e702a14b465b153b6bf055850"
+                    },
+                    "required_dependencies": [],
+                    "size": 452457,
+                    "date_published": "2023-07-22T04:06:15.590Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "MWxCzgvxIHttkvbh",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "xaeros-minimap"
+            },
+            "name": {
+                "curseforge": "Xaero's Minimap"
+            },
+            "id": {
+                "curseforge": "263420"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "xaerominimap-forge-1.20.1-26.1.0.jar",
+                    "mc_versions": [
+                        "1.20.1",
+                        "1.20"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8231/196/xaerominimap-forge-1.20.1-26.1.0.jar",
+                    "id": "8231196",
+                    "parent_id": "263420",
+                    "hashes": {
+                        "sha1": "5b2be59a71add73676596d0d3350b832552bac70",
+                        "md5": "35779121a4073ba1097db4e5042d61e3"
+                    },
+                    "required_dependencies": [],
+                    "size": 2147158,
+                    "date_published": "2026-06-11T11:13:37.323Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "T6hnEbaVAPfIaKqD",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "xaeros-world-map"
+            },
+            "name": {
+                "curseforge": "Xaero's World Map"
+            },
+            "id": {
+                "curseforge": "317780"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "xaeroworldmap-forge-1.20.1-1.41.2.jar",
+                    "mc_versions": [
+                        "1.20.1",
+                        "1.20"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8298/683/xaeroworldmap-forge-1.20.1-1.41.2.jar",
+                    "id": "8298683",
+                    "parent_id": "317780",
+                    "hashes": {
+                        "sha1": "a60d4c8e04a65ffe82f1ac89ab28a52f357fbbf2",
+                        "md5": "8e5480d7ea106fb6da96e3a84f8dfe03"
+                    },
+                    "required_dependencies": [],
+                    "size": 1390482,
+                    "date_published": "2026-06-22T07:37:56.790Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "IlUc1rCgeDB5RsXW",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "yeetusexperimentus"
+            },
+            "name": {
+                "curseforge": "Yeetus Experimentus"
+            },
+            "id": {
+                "curseforge": "635427"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "YeetusExperimentus-Forge-2.3.1-build.6+mc1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/4680/832/YeetusExperimentus-Forge-2.3.1-build.6+mc1.20.1.jar",
+                    "id": "4680832",
+                    "parent_id": "635427",
+                    "hashes": {
+                        "sha1": "6efdaf5d213f779e51aa84631a5f06a306351e75",
+                        "md5": "b6a02a72cc15d1b1228c4b1ecf7fa3ee"
+                    },
+                    "required_dependencies": [],
+                    "size": 568278,
+                    "date_published": "2023-08-03T18:04:25.470Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "pA4ryBajnZ5rKwm8",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "playeranimator"
+            },
+            "name": {
+                "curseforge": "playerAnimator"
+            },
+            "id": {
+                "curseforge": "658587"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+                    "mc_versions": [
+                        "1.20.1",
+                        "1.20"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://edge.forgecdn.net/files/4587/214/player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+                    "id": "4587214",
+                    "parent_id": "658587",
+                    "hashes": {
+                        "sha1": "16808f94a41d45d8e986b4e4ea6b02ba57fa058a",
+                        "md5": "46f8554181d4d240075ea4919d01fd01"
+                    },
+                    "required_dependencies": [],
+                    "size": 181437,
+                    "date_published": "2023-06-14T20:01:58.627Z"
+                }
+            ]
+        }
+    ],
+    "lockfile_version": 1
+}
